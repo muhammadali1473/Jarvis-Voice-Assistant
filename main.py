@@ -12,8 +12,8 @@ import pyaudio   # ✅ Explicitly using PyAudio
 recognizer = sr.Recognizer()
 
 # 🔑 API Keys
-newsapi = "ee747465d1284f25a5ceb0b77ba9a375"   # Your News API Key
-groq_api = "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"  # Your Groq API Key
+newsapi = "news key"   # Your News API Key
+groq_api = "groq apki"  # Your Groq API Key
 
 # ✅ Fixed Speak function (safe delete)
 def speak(text):
