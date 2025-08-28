@@ -1,8 +1,8 @@
-from openai import OpenAI
+from groq import Groq
  
 # pip install openai 
 # if you saved the key under a different environment variable name, you can do something like:
-client = OpenAI(
+client = groq(
   api_key="<Your Key Here>",
 )
 
